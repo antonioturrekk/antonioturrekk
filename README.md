@@ -2,10 +2,10 @@
 
 ## Sobre mim
 
-* [cite_start]Explorando novas tecnologias e desenvolvendo soluções de software inovadoras
-* [cite_start]Estudando Técnico em Desenvolvimento de Sistemas no SENAI (2024 - 2026)
-* [cite_start]Buscando minha primeira oportunidade como Jovem Aprendiz
-* [cite_start]Aprofundando conhecimentos em Inteligência Artificial, Hardware e Modelagem 3D
+* Explorando novas tecnologias e desenvolvendo soluções de software inovadoras
+* Estudando Técnico em Desenvolvimento de Sistemas no SENAI (2024 - 2026)
+* Buscando minha primeira oportunidade como Jovem Aprendiz
+* Aprofundando conhecimentos em Inteligência Artificial, Hardware e Modelagem 3D
 
 ## Minhas Skills
 
