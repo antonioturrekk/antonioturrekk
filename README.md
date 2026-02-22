@@ -4,7 +4,7 @@
 
 * Explorando novas tecnologias e desenvolvendo soluções de software inovadoras
 * Estudando Técnico em Desenvolvimento de Sistemas no SENAI (2024 - 2026)
-* Buscando minha primeira oportunidade como Jovem Aprendiz
+* Atualmente como suporte de TI na Prosyst
 * Aprofundando conhecimentos em Inteligência Artificial, Hardware e Modelagem 3D
 
 ## Minhas Skills
@@ -20,7 +20,7 @@
 ![3D Modeling](https://img.shields.io/badge/Modelagem_3D-FFB13B?style=for-the-badge&logo=sketchup&logoColor=white)
 ![3D Printing](https://img.shields.io/badge/Impressão_3D-000000?style=for-the-badge&logo=ultimaker&logoColor=white)
 
-### Sistemas e Hardware (Meu Setup: 16GB RAM)
+### Sistemas e Hardware
 ![Hardware](https://img.shields.io/badge/Hardware_Avançado-555555?style=for-the-badge&logo=cpu-z&logoColor=white)
 ![Windows](https://img.shields.io/badge/Sistemas_Operacionais-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![AI](https://img.shields.io/badge/IA_Avançada-FF6F00?style=for-the-badge&logo=openai&logoColor=white)
