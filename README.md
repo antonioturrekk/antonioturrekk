@@ -4,7 +4,7 @@
 
 * Explorando novas tecnologias e desenvolvendo soluções de software inovadoras
 * Estudando Técnico em Desenvolvimento de Sistemas no SENAI (2024 - 2026)
-* Atualmente como suporte de TI na Prosyst
+* Com experiencia em suporte de TI na Prosyst Sistemas
 * Aprofundando conhecimentos em Inteligência Artificial, Hardware e Modelagem 3D
 
 ## Minhas Skills
